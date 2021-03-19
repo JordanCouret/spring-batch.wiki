@@ -1,7 +1,7 @@
 # Complete Ex1Configuration.class
 
 ## Goal
-Input : A csv file with one student
+Input : A csv file with one student  
 Output expected : The user should be insert in the database
 
 
@@ -14,4 +14,10 @@ Output expected : The user should be insert in the database
 
 
 ## How validate ? 
-Ex1Tests.class
+Launch Ex1Tests.class
+
+## Correction
+<details> 
+<summary>Please try, before read this correction</summary>
+* 3 type of dependency injection 
+</details>
