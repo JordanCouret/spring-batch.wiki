@@ -1,1 +1,3 @@
-Welcome to the spring-batch wiki!
+Welcome to the spring-batch-training wiki!
+
+Work in progress
